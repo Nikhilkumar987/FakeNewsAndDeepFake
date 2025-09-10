@@ -1,0 +1,22 @@
+# Core ML
+torch==2.5.1+cu121 --index-url https://download.pytorch.org/whl/cu121
+torchvision==0.20.1+cu121 --index-url https://download.pytorch.org/whl/cu121
+torchaudio==2.5.1+cu121 --index-url https://download.pytorch.org/whl/cu121
+
+# Hugging Face
+transformers==4.44.2
+datasets==3.0.1
+evaluate==0.4.2
+accelerate==0.34.2
+
+# Data
+pandas==2.2.3
+scikit-learn==1.5.2
+
+# FastAPI (for serving model)
+fastapi==0.115.0
+uvicorn==0.30.6
+
+# Optional (for logs + dev)
+tensorboard==2.17.1
+python-multipart==0.0.9
